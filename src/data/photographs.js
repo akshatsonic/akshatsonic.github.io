@@ -656,5 +656,124 @@ export const photographs = [
     "caption": "A city view from a passing window.",
     "width": 996,
     "height": 996
+  },
+  {
+    "src": "/portfolio-assets/photographs/warm-street-portrait.jpg",
+    "title": "A warm greeting",
+    "caption": "A portrait on a sunlit street.",
+    "width": 608,
+    "height": 1080
+  },
+  {
+    "src": "/portfolio-assets/photographs/school-bus-morning.jpg",
+    "title": "Morning departure",
+    "caption": "Students gather beside the yellow school bus.",
+    "width": 1080,
+    "height": 608
+  },
+  {
+    "src": "/portfolio-assets/photographs/young-photographer.jpg",
+    "title": "Young photographer",
+    "caption": "Holding a camera with an easy smile.",
+    "width": 608,
+    "height": 1080
+  },
+  {
+    "src": "/portfolio-assets/photographs/coconut-stall-80.jpg",
+    "title": "The coconut stall",
+    "caption": "A vendor looks up behind a stack of green coconuts.",
+    "width": 1080,
+    "height": 608
+  },
+  {
+    "src": "/portfolio-assets/photographs/roadside-conversation.jpg",
+    "title": "By the curb",
+    "caption": "Two men share a quiet conversation by the road.",
+    "width": 1080,
+    "height": 607
+  },
+  {
+    "src": "/portfolio-assets/photographs/morning-sweeper-bw.jpg",
+    "title": "Morning haze",
+    "caption": "Sweeping the street against the morning traffic in black and white.",
+    "width": 1080,
+    "height": 608
+  },
+  {
+    "src": "/portfolio-assets/photographs/frazer-town-cafe-window.jpg",
+    "title": "Frazer Town window",
+    "caption": "Warm lights and plants behind a quiet cafe glass.",
+    "width": 1080,
+    "height": 608
+  },
+  {
+    "src": "/portfolio-assets/photographs/frazer-suites-planter.jpg",
+    "title": "Off the pavement",
+    "caption": "A brief pause on a stone ledge below the signboards.",
+    "width": 608,
+    "height": 1080
+  },
+  {
+    "src": "/portfolio-assets/photographs/stairwell-descent.jpg",
+    "title": "Between floors",
+    "caption": "Descending an open stairwell framed in cream plaster.",
+    "width": 607,
+    "height": 1080
+  },
+  {
+    "src": "/portfolio-assets/photographs/street-walk-perspective.jpg",
+    "title": "On the walk",
+    "caption": "A tree-lined lane unfolding past a photographer's shoulder.",
+    "width": 608,
+    "height": 1080
+  },
+  {
+    "src": "/portfolio-assets/photographs/over-the-shoulder.jpg",
+    "title": "Over the shoulder",
+    "caption": "A child looks back from the safety of a parent's arms.",
+    "width": 608,
+    "height": 1080
+  },
+  {
+    "src": "/portfolio-assets/photographs/fruit-stall-pyramids.jpg",
+    "title": "Colour in rows",
+    "caption": "Stacked apples, oranges and guavas behind the market glass.",
+    "width": 1080,
+    "height": 608
+  },
+  {
+    "src": "/portfolio-assets/photographs/morning-commute-lane.jpg",
+    "title": "Before the bell",
+    "caption": "A sunlit morning commute beneath the canopy.",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "src": "/portfolio-assets/photographs/schoolboys-by-bicycle.jpg",
+    "title": "Two friends",
+    "caption": "A quiet exchange beside a bicycle on the morning road.",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "src": "/portfolio-assets/photographs/geometric-staircase-saree.jpg",
+    "title": "Green on cream",
+    "caption": "A woman in a green saree climbs a geometric stairwell.",
+    "width": 607,
+    "height": 1080
+  },
+  {
+    "src": "/portfolio-assets/photographs/no-flex-zone.jpg",
+    "title": "No flex zone",
+    "caption": "A photographer frames a shot beside sunlit street lettering.",
+    "width": 1080,
+    "height": 608
+  },
+  {
+    "src": "/portfolio-assets/photographs/chai-shop-portrait.jpg",
+    "title": "At the tea stall",
+    "caption": "A portrait amid the warmth and chatter of a tea shop.",
+    "width": 1280,
+    "height": 1920
   }
 ];
