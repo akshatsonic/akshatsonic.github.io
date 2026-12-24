@@ -45,6 +45,10 @@ html:has(body.dr) { background: #121212; scroll-behavior: smooth; scroll-padding
 /* The fixed picture and its flat veil */
 body.dr::before, body.dr::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; display: block; }
 body.dr::before { background: var(--bgimg, url("/portfolio-assets/instagram-posts/18044205263439212.webp")) 40% 50% / cover no-repeat; transform: scale(1.02); animation: breathe 40s ease-in-out infinite alternate; }
+body.dr.dr-bg-rotate::before { display: none; }
+.dr-bg-rotator { position: fixed; inset: 0; z-index: -2; pointer-events: none; overflow: hidden; }
+.dr-bg-rotator span { position: absolute; inset: 0; background-position: 40% 50%; background-size: cover; background-repeat: no-repeat; opacity: 0; transform: scale(1.02); animation: breathe 40s ease-in-out infinite alternate; transition: opacity 1.8s var(--ease); will-change: opacity, transform; }
+.dr-bg-rotator span.is-active { opacity: 1; }
 body.dr::after { background: var(--veil); filter: none; width: auto; height: auto; }
 @keyframes breathe { to { transform: scale(1.1); } }
 
@@ -379,7 +383,7 @@ body.dr:has(.dr-bgvideo)::after { display: none; }
   .dr-bgvideo { display: none; }
   .dr-hero { background: url("/portfolio-assets/video/hero.jpg") center / cover; }
   html:has(body.dr) { scroll-behavior: auto; }
-  body.dr::before { animation: none; transform: none; }
+  body.dr::before, .dr-bg-rotator span { animation: none; transform: none; transition: none; }
   html.js::before { display: none; }
   #dr-lightbox { transition: none; }
   .dr-bgvideo, .dr-hero-in { animation: none !important; }
