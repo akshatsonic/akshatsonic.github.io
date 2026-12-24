@@ -5,12 +5,15 @@ import Nav from "../components/Nav.astro";
 import Foot from "../components/Foot.astro";
 import Lightbox from "../components/Lightbox.astro";
 import { getCollection } from "astro:content";
-import { photographs } from "../data/photographs.js";
+import { allPhotographs, photographs } from "../data/photographs.js";
 import "../styles/portfolio.css";
 
 const posts = (await getCollection("blog", ({ data }) => !import.meta.env.PROD || !data.draft)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const fmt = (d: Date) => d.toLocaleDateString("en-US", { month: "short", year: "numeric" });
-const featured = [14, 74, 10, 4].map((i) => ({ i, p: photographs[i] }));
+const featured = [14, 74, 10, 4]
+  .map((idx) => allPhotographs[idx])
+  .filter((p) => p && !p.archived)
+  .map((p) => ({ i: photographs.indexOf(p), p }));
 const photoData = JSON.stringify(photographs).replace(/</g, "\\u003c");
 const social: [string, string][] = [
   ["LinkedIn", "https://linkedin.com/in/akshatsoni"],

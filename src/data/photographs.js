@@ -1,4 +1,4 @@
-export const photographs = [
+const allPhotographs = [
   {
     "src": "/portfolio-assets/instagram-posts/18044205263439212.webp",
     "title": "Flow and flame",
@@ -151,7 +151,8 @@ export const photographs = [
     "title": "One frame",
     "caption": "A still figure framed by glass and shadow.",
     "width": 1440,
-    "height": 1799
+    "height": 1799,
+    "archived": true
   },
   {
     "src": "/portfolio-assets/instagram-posts/17998272944477589.jpg",
@@ -172,7 +173,8 @@ export const photographs = [
     "title": "Looking out",
     "caption": "A quiet view over the hill town.",
     "width": 1440,
-    "height": 810
+    "height": 810,
+    "archived": true
   },
   {
     "src": "/portfolio-assets/instagram-posts/18043646161889302.jpg",
@@ -200,7 +202,8 @@ export const photographs = [
     "title": "By the water",
     "caption": "A breeze across the lakeside.",
     "width": 1440,
-    "height": 809
+    "height": 809,
+    "archived": true
   },
   {
     "src": "/portfolio-assets/instagram-posts/18029775539294583.jpg",
@@ -235,7 +238,8 @@ export const photographs = [
     "title": "Garden light",
     "caption": "A smile beneath the trees.",
     "width": 1440,
-    "height": 960
+    "height": 960,
+    "archived": true
   },
   {
     "src": "/portfolio-assets/instagram-posts/17949255182704384.jpg",
@@ -476,11 +480,11 @@ export const photographs = [
     "height": 1800
   },
   {
-    "src": "/portfolio-assets/instagram-posts/17974005986064760.jpg",
+    "src": "/portfolio-assets/photographs/last-light.jpg",
     "title": "Last light",
     "caption": "The sun touches the mountain ridge.",
-    "width": 1440,
-    "height": 1800
+    "width": 624,
+    "height": 416
   },
   {
     "src": "/portfolio-assets/instagram-posts/18162724756276983.jpg",
@@ -763,3 +767,6 @@ export const photographs = [
     "height": 608
   }
 ];
+
+export { allPhotographs };
+export const photographs = allPhotographs.filter((p) => !p.archived);

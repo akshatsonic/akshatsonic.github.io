@@ -16,7 +16,8 @@ const photoData = JSON.stringify(photographs).replace(/</g, "\\u003c");
     <BaseHead title="Photographs — Akshat Soni" description="A few moments, held in light. Photographs by Akshat Soni." image="/portfolio-assets/instagram-posts/18044205263439212.webp" />
     <Fonts />
   </head>
-  <body class="dr">
+  <body class="dr dr-bg-rotate">
+    <div class="dr-bg-rotator" aria-hidden="true"><span class="is-active" style={photographs[0] ? `background-image: url("${photographs[0].src}")` : undefined}></span><span></span></div>
     <Nav current="/photographs/" />
     <main class="dr-page">
       <h1 class="dr-h1"><span class="mask"><span>Less scrolling.</span></span><span class="mask"><span>More seeing.</span></span></h1>

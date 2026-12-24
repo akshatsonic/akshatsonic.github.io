@@ -64,6 +64,33 @@
   }, { passive: true });
   }
 
+  // Background rotator on /photographs/: smoothly crossfade through all visible photos.
+  const rotator = document.querySelector('.dr-bg-rotator');
+  if (rotator && photoData && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const photos = JSON.parse(photoData.textContent);
+    const layers = rotator.querySelectorAll('span');
+    if (photos.length > 1 && layers.length === 2) {
+      let active = 0;
+      let idx = 0;
+      let busy = false;
+      setInterval(async () => {
+        if (document.hidden || busy) return;
+        busy = true;
+        idx = (idx + 1) % photos.length;
+        const src = photos[idx].src;
+        const pre = new Image();
+        pre.src = src;
+        await pre.decode().catch(() => {});
+        const nextLayer = 1 - active;
+        layers[nextLayer].style.backgroundImage = `url("${src}")`;
+        layers[nextLayer].classList.add('is-active');
+        layers[active].classList.remove('is-active');
+        active = nextLayer;
+        busy = false;
+      }, 6500);
+    }
+  }
+
   // Phone menu: close it after a link, so same-page anchors don't leave it open.
   const menu = document.querySelector('.dr-menu');
   menu?.addEventListener('click', (e) => { if (e.target.closest('nav a')) menu.open = false; });
