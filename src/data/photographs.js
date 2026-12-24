@@ -761,12 +761,5 @@ export const photographs = [
     "caption": "A photographer frames a shot beside sunlit street lettering.",
     "width": 1080,
     "height": 608
-  },
-  {
-    "src": "/portfolio-assets/photographs/chai-shop-portrait.jpg",
-    "title": "At the tea stall",
-    "caption": "A portrait amid the warmth and chatter of a tea shop.",
-    "width": 1280,
-    "height": 1920
   }
 ];
