@@ -480,11 +480,11 @@ const allPhotographs = [
     "height": 1800
   },
   {
-    "src": "/portfolio-assets/instagram-posts/17974005986064760.jpg",
+    "src": "/portfolio-assets/photographs/last-light.jpg",
     "title": "Last light",
     "caption": "The sun touches the mountain ridge.",
-    "width": 1440,
-    "height": 1800
+    "width": 624,
+    "height": 416
   },
   {
     "src": "/portfolio-assets/instagram-posts/18162724756276983.jpg",
