@@ -672,13 +672,6 @@ export const photographs = [
     "height": 608
   },
   {
-    "src": "/portfolio-assets/photographs/young-photographer.jpg",
-    "title": "Young photographer",
-    "caption": "Holding a camera with an easy smile.",
-    "width": 608,
-    "height": 1080
-  },
-  {
     "src": "/portfolio-assets/photographs/coconut-stall-80.jpg",
     "title": "The coconut stall",
     "caption": "A vendor looks up behind a stack of green coconuts.",
